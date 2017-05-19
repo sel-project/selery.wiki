@@ -1,3 +1,3 @@
-- Plugin
-   - Commands
-   - Events
+Plugin
+- [Commands](Commands)
+- [Events](Events)
