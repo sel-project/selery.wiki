@@ -2,9 +2,11 @@
 - [Requirements](about_requirements)
 - [Running](about_running)
 
-**Node**
+**Generic**
+- [Plugin's structure](generic_plugins-structure)
 
-- **[Plugin](plugin)**
+**Node**
+- **Plugin**
    - [Introduction](plugin_introduction)
    - [Commands](plugin_commands)
    - [Events](plugin_events)
