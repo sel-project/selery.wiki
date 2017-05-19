@@ -10,3 +10,8 @@
    - [Introduction](plugin_introduction)
    - [Commands](plugin_commands)
    - [Events](plugin_events)
+- **World**
+   - Items
+   - Blocks
+   - Tiles
+   - Entities
