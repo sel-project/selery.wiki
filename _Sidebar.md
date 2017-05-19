@@ -1,3 +1,5 @@
-Plugin
-- [Commands](Commands)
-- [Events](Events)
+
+**[Plugin](plugin)**
+- [Introduction](plugin_introduction)
+- [Commands](plugin_commands)
+- [Events](plugin_events)
